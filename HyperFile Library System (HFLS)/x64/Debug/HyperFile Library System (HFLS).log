@@ -1,0 +1,12 @@
+﻿  main.cpp
+C:\Users\Hossam\source\repos\HyperFile Library System (HFLS)\HyperFile Library System (HFLS)\main.cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+      C:\Users\Hossam\source\repos\HyperFile Library System (HFLS)\HyperFile Library System (HFLS)\main.cpp(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+  User.cpp
+C:\Users\Hossam\source\repos\HyperFile Library System (HFLS)\HyperFile Library System (HFLS)\User.cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+      C:\Users\Hossam\source\repos\HyperFile Library System (HFLS)\HyperFile Library System (HFLS)\User.cpp(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+  Generating Code...
+  HyperFile Library System (HFLS).vcxproj -> C:\Users\Hossam\source\repos\HyperFile Library System (HFLS)\x64\Debug\HyperFile Library System (HFLS).exe
